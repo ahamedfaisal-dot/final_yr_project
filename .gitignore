@@ -1,0 +1,8 @@
+# recordings, scan results and saved models stay on the Pi
+data/
+__pycache__/
+*.pyc
+*.iq
+.env
+*.key
+*.pem
